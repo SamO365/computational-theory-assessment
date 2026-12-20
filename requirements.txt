@@ -10,7 +10,7 @@ jupyterlab
 # Jupyter notebook.
 notebook
 # Numerical arrays.
-numpy
+numpy==2.5.5
 # Data Frames.
 pandas
 # Scientific computing.
